@@ -1,6 +1,6 @@
 cask "dataomni" do
-  version "1.3.1"
-  sha256 "e1235fa60ebe539120dbd7090aef6a25cbac8681b57af7b879568830cfef4f78"
+  version "1.3.2"
+  sha256 "ad3cefa405dbbcc97f55bd6eed02d14cbe7cb25ad9aaab87424b24e559518f9e"
 
   url "https://github.com/dataomni-rs/DataOmni/releases/download/v#{version}/DataOmni_#{version}_aarch64.dmg"
   name "DataOmni"
